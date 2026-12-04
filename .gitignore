@@ -8,12 +8,9 @@ __pycache__/
 .venv/
 venv/
 
-# Local editor and agent state
+# Local editor settings
 .idea/
 .vscode/
-.codex/
-.codex_build/
-.agents/
 
 # Generated experiment outputs
 results/
