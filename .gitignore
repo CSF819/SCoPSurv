@@ -1,18 +1,47 @@
+# Python caches and local environments
 __pycache__/
 *.py[cod]
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
 .ipynb_checkpoints/
+.venv/
+venv/
+
+# Local editor and agent state
 .idea/
 .vscode/
 .codex/
+.codex_build/
 .agents/
+
+# Generated experiment outputs
 results/
+output/
 outputs/
+analysis_outputs/
 runs/
 logs/
+wandb/
+tmp/
 *.log
+*.out
+*.err
+*.tmp
 events.out.tfevents.*
+
+# Trained weights and external WSI feature tensors
+checkpoints/
+weights/
+*.pth
+*.pth.tar
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+
+# OS files
 .DS_Store
 Thumbs.db
 
-# Keep the distributed gene tables, splits, and best checkpoints tracked.
+# Keep csv/ and splits/ tracked: they contain required training inputs.
